@@ -19,3 +19,4 @@
 .publications-content>p:first-child{font-size:18px;font-weight:700;line-height:1.5;margin-bottom:18px}
 
 .home-profile h2+p{font-size:16px}
+.topics-toggle{background:transparent;color:var(--accent);font-family:inherit;cursor:pointer;margin:0 0 14px}.topics-toggle:hover{background:#e7efe8}#topic-list>details{margin:6px 0;padding-left:12px;font-size:16px}#topic-list>details>summary{padding:5px 0;line-height:1.5}#topic-list>details[open]>summary{margin-bottom:8px}#topic-list>details>p{margin:0 0 6px}#topic-list>details>p:last-child{margin-bottom:10px}
