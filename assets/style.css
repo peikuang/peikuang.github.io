@@ -32,4 +32,4 @@ a,u,ins{text-decoration:none}
 
 .topics-content details{border-left:0}
 
-.content p:has(+.acem-announcement){margin-bottom:5px}
+.content p:has(+.acem-announcement){margin-bottom:10px}
