@@ -31,3 +31,5 @@ a,u,ins{text-decoration:none}
 .research-content details{border-left:0}
 
 .topics-content details{border-left:0}
+
+.content p:has(+.acem-announcement){margin-bottom:5px}
